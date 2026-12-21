@@ -29,7 +29,7 @@ function render(){
    if(link.hash===location.hash.split('/')[0])link.setAttribute('aria-current','page');
    else link.removeAttribute('aria-current');
  }
- if(location.hash==='#manage'){main.innerHTML='<div class="paper"><a href="#">Back to projects</a><h1>Edit portfolio</h1><p>Update a section and commit your changes on GitHub to save them.</p><p><a href="https://github.com/7amod/analytics-portfolio/edit/main/project-data.js">Edit case-study sections</a></p><p><a href="https://github.com/7amod/analytics-portfolio/edit/main/index.html">Edit homepage, introductions and slides</a></p></div>';main.focus();return;}
+ if(location.hash==='#manage'){main.innerHTML='<div class="paper"><a href="#">Back to projects</a><h1>Edit portfolio</h1><p>Update a section and commit your changes on GitHub to save them.</p><p><a href="https://github.com/MohammedHamdi1/analytics-portfolio/edit/main/project-data.js">Edit case-study sections</a></p><p><a href="https://github.com/MohammedHamdi1/analytics-portfolio/edit/main/index.html">Edit homepage, introductions and slides</a></p></div>';main.focus();return;}
 
  const [key,page]=location.hash.slice(1).split('/');
  if(!projects[key]){main.innerHTML=home;main.focus();window.scrollTo(0,0);return}
